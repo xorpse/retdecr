@@ -1,0 +1,3 @@
+[submodule "cxx/third-party/retdec"]
+	path = cxx/third-party/retdec
+	url = https://github.com/avast/retdec.git
